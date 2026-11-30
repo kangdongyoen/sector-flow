@@ -1,2195 +1,2203 @@
 {
  "source": "naver+yahoo",
- "updated": "2026-11-28 03:11",
- "updated_label": "11월 28일 03:11 기준",
- "date_label": "11월 28일",
- "weekday": "토",
- "market_status": "closed",
- "market_label": "주말 휴장",
+ "updated": "2026-12-01 06:25",
+ "updated_label": "12월 01일 06:25 기준",
+ "date_label": "12월 01일",
+ "weekday": "화",
+ "market_status": "pre",
+ "market_label": "개장 전",
  "us": {
   "state": "closed",
-  "last": "2026-11-27",
-  "half": true,
+  "last": "2026-11-30",
+  "half": false,
   "holiday": null,
-  "label": "미국 어젯밤 마감 · 조기 폐장"
+  "label": "미국 어젯밤 마감"
  },
  "market": [
   {
    "name": "코스피",
-   "day": "2026-11-27",
+   "day": "2026-11-30",
    "inv": {
-    "personal": -17916,
-    "foreign": 11625,
-    "inst": 2190
+    "personal": -27870,
+    "foreign": 29596,
+    "inst": -10237
    },
    "breadth": {
-    "rise": 783,
-    "fall": 109,
-    "steady": 16,
-    "upper": 0,
+    "rise": 675,
+    "fall": 206,
+    "steady": 28,
+    "upper": 4,
     "lower": 0
    }
   },
   {
    "name": "코스닥",
-   "day": "2026-11-27",
+   "day": "2026-11-30",
    "inv": {
-    "personal": -8828,
-    "foreign": 2970,
-    "inst": 5879
+    "personal": -1921,
+    "foreign": -872,
+    "inst": 2881
    },
    "breadth": {
-    "rise": 1559,
-    "fall": 142,
-    "steady": 47,
-    "upper": 12,
+    "rise": 1417,
+    "fall": 280,
+    "steady": 52,
+    "upper": 18,
     "lower": 0
    }
   }
  ],
  "intraday": null,
  "is_live": false,
- "trade_day": "2026-11-27",
- "trade_label": "11월 27일 (금)",
+ "trade_day": "2026-11-30",
+ "trade_label": "11월 30일 (월)",
  "is_today": false,
- "headline": "11월 27일 돈은 생물공학 · 생명과학도구및서비스로 갔다",
- "subline": "생물공학 60개 중 51개 상승 · 오른 업종 68개 · 빠진 업종 5개",
+ "headline": "11월 30일 돈은 전자장비와기기 · 생명보험으로 갔다",
+ "subline": "전자장비와기기 104개 중 89개 상승 · 오른 업종 67개 · 빠진 업종 6개",
  "mood": {
   "mood": "좋음",
   "emoji": "🟢",
-  "score": 2,
+  "score": 4,
   "why": [
    "미국 선물 강세",
    "미국 반도체 강세",
-   "공포지수 높음"
+   "환율 안정"
   ]
  },
  "top_in": [
-  "생물공학",
-  "생명과학도구및서비스",
-  "증권"
+  "전자장비와기기",
+  "생명보험",
+  "반도체와반도체장비"
  ],
  "top_out": [
   "다각화된통신서비스",
-  "백화점과일반상점",
-  "화장품"
+  "부동산",
+  "판매업체"
  ],
  "sectors": [
   {
-   "name": "생명과학도구및서비스",
-   "no": 262,
-   "chg": 12.15,
-   "total": 42,
-   "rise": 31,
-   "fall": 4,
-   "steady": 7,
-   "part": 0.74,
-   "spark": [
-    -2.41,
-    2.47,
-    -0.71,
-    5.37,
-    12.15
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 17.33,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 14.48,
-   "hot": false
-  },
-  {
-   "name": "생물공학",
-   "no": 286,
-   "chg": 11.69,
-   "total": 60,
-   "rise": 51,
-   "fall": 5,
-   "steady": 4,
-   "part": 0.85,
-   "spark": [
-    -1.25,
-    -0.33,
-    3.45,
-    1.56,
-    11.69
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 15.5,
-   "streak_sign": 1,
-   "streak": 3,
-   "flow": 14.96,
-   "hot": true
-  },
-  {
-   "name": "통신장비",
-   "no": 294,
-   "chg": 10.01,
-   "total": 55,
-   "rise": 47,
-   "fall": 4,
-   "steady": 4,
-   "part": 0.85,
-   "spark": [
-    -0.2,
-    4.92,
-    -5.3,
-    4.24,
-    10.01
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 13.71,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 12.81,
-   "hot": true
-  },
-  {
-   "name": "증권",
-   "no": 321,
-   "chg": 9.67,
-   "total": 39,
-   "rise": 39,
-   "fall": 0,
-   "steady": 0,
-   "part": 1,
-   "spark": [
-    -2.57,
-    3.85,
-    -1.46,
-    1.41,
-    9.67
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 10.89,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 13.54,
-   "hot": true
-  },
-  {
-   "name": "기계",
-   "no": 299,
-   "chg": 8.85,
-   "total": 107,
-   "rise": 97,
-   "fall": 3,
-   "steady": 7,
-   "part": 0.91,
-   "spark": [
-    -1.42,
-    9.74,
-    -4.12,
-    0.39,
-    8.85
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 13.34,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 11.75,
-   "hot": true
-  },
-  {
-   "name": "에너지장비및서비스",
-   "no": 295,
-   "chg": 8.54,
-   "total": 35,
-   "rise": 32,
-   "fall": 1,
-   "steady": 2,
-   "part": 0.91,
-   "spark": [
-    -2.73,
-    5.24,
-    -3.9,
-    -0.47,
-    8.54
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 6.27,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 11.34,
-   "hot": true
-  },
-  {
-   "name": "판매업체",
-   "no": 265,
-   "chg": 7.92,
-   "total": 13,
-   "rise": 10,
-   "fall": 2,
-   "steady": 1,
-   "part": 0.77,
-   "spark": [
-    -4.24,
-    4.21,
-    -0.48,
-    0.13,
-    7.92
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 7.32,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 9.63,
-   "hot": false
-  },
-  {
-   "name": "전자제품",
-   "no": 307,
-   "chg": 7.89,
-   "total": 15,
-   "rise": 13,
-   "fall": 1,
-   "steady": 1,
-   "part": 0.87,
-   "spark": [
-    -5.27,
-    15.41,
-    -4.18,
-    -1.29,
-    7.89
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 11.57,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 10.23,
-   "hot": true
-  },
-  {
-   "name": "전기장비",
-   "no": 306,
-   "chg": 7.4,
-   "total": 35,
-   "rise": 33,
-   "fall": 1,
-   "steady": 1,
-   "part": 0.94,
-   "spark": [
-    -1.55,
-    7.56,
-    -7.17,
-    -0.33,
-    7.4
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 5.23,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 10,
-   "hot": true
-  },
-  {
-   "name": "우주항공과국방",
-   "no": 284,
-   "chg": 7.11,
-   "total": 37,
-   "rise": 35,
-   "fall": 1,
-   "steady": 1,
-   "part": 0.95,
-   "spark": [
-    -4.8,
-    8.03,
-    0.14,
-    0.66,
-    7.11
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 11.04,
-   "streak_sign": 1,
-   "streak": 4,
-   "flow": 9.67,
-   "hot": true
-  },
-  {
-   "name": "건강관리업체및서비스",
-   "no": 316,
-   "chg": 7.02,
-   "total": 31,
-   "rise": 28,
-   "fall": 2,
-   "steady": 1,
-   "part": 0.9,
-   "spark": [
-    -2.82,
-    2.17,
-    2.94,
-    0.86,
-    7.02
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 10.32,
-   "streak_sign": 1,
-   "streak": 4,
-   "flow": 9.27,
-   "hot": true
-  },
-  {
-   "name": "핸드셋",
-   "no": 292,
-   "chg": 7,
-   "total": 57,
-   "rise": 54,
-   "fall": 2,
-   "steady": 1,
-   "part": 0.95,
-   "spark": [
-    -1.98,
-    6.35,
-    -1.94,
-    -0.01,
-    7
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 9.37,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 9.52,
-   "hot": true
-  },
-  {
-   "name": "전기제품",
-   "no": 283,
-   "chg": 6.89,
-   "total": 68,
-   "rise": 60,
-   "fall": 2,
-   "steady": 6,
-   "part": 0.88,
-   "spark": [
-    -2.54,
-    9.92,
-    -3.88,
-    -1.48,
-    6.89
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 8.44,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 8.98,
-   "hot": true
-  },
-  {
-   "name": "화학",
-   "no": 272,
-   "chg": 6.83,
-   "total": 122,
-   "rise": 107,
-   "fall": 12,
-   "steady": 3,
-   "part": 0.88,
-   "spark": [
-    -4.11,
-    9.16,
-    -2.96,
-    0.07,
-    6.83
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 8.59,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 8.91,
-   "hot": true
-  },
-  {
-   "name": "건강관리기술",
-   "no": 288,
-   "chg": 6.58,
-   "total": 13,
-   "rise": 13,
-   "fall": 0,
-   "steady": 0,
-   "part": 1,
-   "spark": [
-    -1.88,
-    1.39,
-    2.58,
-    1.36,
-    6.58
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 10.24,
-   "streak_sign": 1,
-   "streak": 4,
-   "flow": 9.21,
-   "hot": true
-  },
-  {
-   "name": "소프트웨어",
-   "no": 287,
-   "chg": 6.55,
-   "total": 76,
-   "rise": 63,
-   "fall": 6,
-   "steady": 7,
-   "part": 0.83,
-   "spark": [
-    -1.17,
-    3.24,
-    9.45,
-    0.79,
-    6.55
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 19.93,
-   "streak_sign": 1,
-   "streak": 4,
-   "flow": 8.28,
-   "hot": false
-  },
-  {
-   "name": "IT서비스",
-   "no": 267,
-   "chg": 6.48,
-   "total": 119,
-   "rise": 104,
-   "fall": 11,
-   "steady": 4,
-   "part": 0.87,
-   "spark": [
-    -8.62,
-    9.64,
-    1.59,
-    -1.95,
-    6.48
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 6.26,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 8.4,
-   "hot": true
-  },
-  {
-   "name": "석유와가스",
-   "no": 313,
-   "chg": 6.4,
-   "total": 19,
-   "rise": 17,
-   "fall": 1,
-   "steady": 1,
-   "part": 0.89,
-   "spark": [
-    -4.25,
-    4.43,
-    -5.27,
-    1.32,
-    6.4
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 2.11,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 8.4,
-   "hot": true
-  },
-  {
-   "name": "건강관리장비와용품",
-   "no": 281,
-   "chg": 6.13,
-   "total": 105,
-   "rise": 84,
-   "fall": 10,
-   "steady": 11,
-   "part": 0.8,
-   "spark": [
-    -1.6,
-    2.87,
-    1.86,
-    0.47,
-    6.13
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 9.94,
-   "streak_sign": 1,
-   "streak": 4,
-   "flow": 7.6,
-   "hot": false
-  },
-  {
-   "name": "레저용장비와제품",
-   "no": 271,
-   "chg": 6.09,
-   "total": 13,
-   "rise": 13,
-   "fall": 0,
-   "steady": 0,
-   "part": 1,
-   "spark": [
-    -0.36,
-    -0.2,
-    -1.96,
-    1.67,
-    6.09
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 5.16,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 8.53,
-   "hot": true
-  },
-  {
-   "name": "디스플레이장비및부품",
-   "no": 269,
-   "chg": 6.06,
-   "total": 72,
-   "rise": 54,
-   "fall": 14,
-   "steady": 4,
-   "part": 0.75,
-   "spark": [
-    -2.1,
-    3.7,
-    -2.68,
-    2.04,
-    6.06
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 6.93,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 7.27,
-   "hot": false
-  },
-  {
-   "name": "비철금속",
-   "no": 322,
-   "chg": 5.89,
-   "total": 40,
-   "rise": 34,
-   "fall": 3,
-   "steady": 3,
-   "part": 0.85,
-   "spark": [
-    -1.95,
-    3.82,
-    0.7,
-    0.68,
-    5.89
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 9.28,
-   "streak_sign": 1,
-   "streak": 4,
-   "flow": 7.54,
-   "hot": true
-  },
-  {
    "name": "전자장비와기기",
    "no": 282,
-   "chg": 5.77,
-   "total": 105,
-   "rise": 97,
-   "fall": 5,
-   "steady": 3,
-   "part": 0.92,
+   "chg": 10.25,
+   "total": 104,
+   "rise": 89,
+   "fall": 11,
+   "steady": 4,
+   "part": 0.86,
+   "naver_chg": 10.33,
+   "excluded": [
+    "솔루믹스"
+   ],
    "spark": [
-    -0.27,
     9.43,
     -10.09,
     2.56,
-    5.77
+    5.42,
+    10.25
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": 6.44,
+   "chg5": 17.28,
    "streak_sign": 1,
-   "streak": 2,
-   "flow": 7.71,
+   "streak": 3,
+   "flow": 13.2,
    "hot": true
   },
   {
    "name": "반도체와반도체장비",
    "no": 278,
-   "chg": 5.37,
-   "total": 175,
-   "rise": 170,
+   "chg": 9.14,
+   "total": 174,
+   "rise": 168,
    "fall": 3,
-   "steady": 2,
+   "steady": 3,
    "part": 0.97,
+   "naver_chg": 9.22,
+   "excluded": [
+    "티엘엔지니어링"
+   ],
    "spark": [
-    -2.57,
     6.6,
     -10.31,
     1.19,
-    5.37
+    5.2,
+    9.14
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": -0.68,
+   "chg5": 11.08,
    "streak_sign": 1,
-   "streak": 2,
-   "flow": 7.39,
+   "streak": 3,
+   "flow": 12.58,
    "hot": true
   },
   {
    "name": "생명보험",
    "no": 330,
-   "chg": 5.32,
+   "chg": 9.2,
    "total": 3,
    "rise": 3,
    "fall": 0,
    "steady": 0,
    "part": 1,
    "spark": [
-    -5.61,
     9.33,
     -10.04,
     1.79,
-    5.32
+    5.34,
+    9.2
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": -0.48,
+   "chg5": 15.16,
    "streak_sign": 1,
-   "streak": 2,
-   "flow": 7.45,
+   "streak": 3,
+   "flow": 12.88,
    "hot": false
   },
   {
-   "name": "건설",
-   "no": 279,
-   "chg": 5.18,
-   "total": 76,
-   "rise": 67,
-   "fall": 2,
-   "steady": 7,
-   "part": 0.88,
+   "name": "전기장비",
+   "no": 306,
+   "chg": 9.03,
+   "total": 35,
+   "rise": 31,
+   "fall": 0,
+   "steady": 4,
+   "part": 0.89,
    "spark": [
-    -6.72,
-    5.27,
-    -2.16,
-    -1.47,
-    5.18
+    7.56,
+    -7.17,
+    -0.33,
+    7.62,
+    9.03
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": -0.43,
+   "chg5": 16.77,
    "streak_sign": 1,
-   "streak": 1,
-   "flow": 6.75,
+   "streak": 2,
+   "flow": 11.85,
+   "hot": true
+  },
+  {
+   "name": "소프트웨어",
+   "no": 287,
+   "chg": 7.1,
+   "total": 76,
+   "rise": 60,
+   "fall": 9,
+   "steady": 7,
+   "part": 0.79,
+   "spark": [
+    3.24,
+    9.45,
+    0.79,
+    6.69,
+    7.1
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 30.14,
+   "streak_sign": 1,
+   "streak": 5,
+   "flow": 8.75,
+   "hot": false
+  },
+  {
+   "name": "증권",
+   "no": 321,
+   "chg": 6.67,
+   "total": 39,
+   "rise": 38,
+   "fall": 1,
+   "steady": 0,
+   "part": 0.97,
+   "spark": [
+    3.85,
+    -1.46,
+    1.41,
+    8.91,
+    6.67
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 20.56,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 9.18,
+   "hot": true
+  },
+  {
+   "name": "석유와가스",
+   "no": 313,
+   "chg": 6.6,
+   "total": 19,
+   "rise": 17,
+   "fall": 1,
+   "steady": 1,
+   "part": 0.89,
+   "spark": [
+    4.43,
+    -5.27,
+    1.32,
+    6.62,
+    6.6
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 13.92,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 8.66,
+   "hot": true
+  },
+  {
+   "name": "통신장비",
+   "no": 294,
+   "chg": 6.45,
+   "total": 56,
+   "rise": 48,
+   "fall": 4,
+   "steady": 4,
+   "part": 0.86,
+   "spark": [
+    4.92,
+    -5.3,
+    4.24,
+    10,
+    6.45
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 21.28,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 8.31,
+   "hot": true
+  },
+  {
+   "name": "전자제품",
+   "no": 307,
+   "chg": 6.42,
+   "total": 15,
+   "rise": 10,
+   "fall": 5,
+   "steady": 0,
+   "part": 0.67,
+   "spark": [
+    15.41,
+    -4.18,
+    -1.29,
+    6.95,
+    6.42
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 24.24,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 7.29,
+   "hot": false
+  },
+  {
+   "name": "항공사",
+   "no": 305,
+   "chg": 6.41,
+   "total": 9,
+   "rise": 9,
+   "fall": 0,
+   "steady": 0,
+   "part": 1,
+   "spark": [
+    2.96,
+    5.31,
+    -3.51,
+    2.92,
+    6.41
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 14.58,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 8.97,
+   "hot": true
+  },
+  {
+   "name": "핸드셋",
+   "no": 292,
+   "chg": 6.29,
+   "total": 57,
+   "rise": 52,
+   "fall": 4,
+   "steady": 1,
+   "part": 0.91,
+   "spark": [
+    6.35,
+    -1.94,
+    -0.01,
+    6.69,
+    6.29
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 18.25,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 8.35,
+   "hot": true
+  },
+  {
+   "name": "컴퓨터와주변기기",
+   "no": 293,
+   "chg": 6.27,
+   "total": 21,
+   "rise": 15,
+   "fall": 3,
+   "steady": 3,
+   "part": 0.71,
+   "spark": [
+    2.96,
+    -1.44,
+    0.77,
+    4.23,
+    6.27
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 13.27,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 7.32,
+   "hot": false
+  },
+  {
+   "name": "기계",
+   "no": 299,
+   "chg": 5.87,
+   "total": 107,
+   "rise": 96,
+   "fall": 6,
+   "steady": 5,
+   "part": 0.9,
+   "spark": [
+    9.74,
+    -4.12,
+    0.39,
+    8.64,
+    5.87
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 21.49,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 7.75,
    "hot": true
   },
   {
    "name": "복합기업",
    "no": 276,
-   "chg": 4.99,
+   "chg": 5.39,
    "total": 24,
-   "rise": 21,
-   "fall": 3,
+   "rise": 23,
+   "fall": 1,
    "steady": 0,
-   "part": 0.88,
+   "part": 0.96,
    "spark": [
-    -3.53,
     8.19,
     -5.92,
     0.46,
-    4.99
+    5.05,
+    5.39
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": 3.57,
+   "chg5": 13.21,
    "streak_sign": 1,
-   "streak": 2,
-   "flow": 6.51,
+   "streak": 3,
+   "flow": 7.37,
    "hot": true
   },
   {
-   "name": "조선",
-   "no": 291,
-   "chg": 4.93,
-   "total": 31,
-   "rise": 28,
-   "fall": 1,
+   "name": "에너지장비및서비스",
+   "no": 295,
+   "chg": 4.79,
+   "total": 35,
+   "rise": 30,
+   "fall": 3,
    "steady": 2,
-   "part": 0.9,
-   "spark": [
-    -4.47,
-    5.85,
-    -2.09,
-    -1.16,
-    4.93
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 2.68,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 6.51,
-   "hot": true
-  },
-  {
-   "name": "디스플레이패널",
-   "no": 327,
-   "chg": 4.49,
-   "total": 6,
-   "rise": 4,
-   "fall": 0,
-   "steady": 2,
-   "part": 0.67,
-   "spark": [
-    -4.57,
-    5.56,
-    -3.67,
-    -1.17,
-    4.49
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 0.21,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 5.1,
-   "hot": false
-  },
-  {
-   "name": "창업투자",
-   "no": 277,
-   "chg": 4.4,
-   "total": 87,
-   "rise": 42,
-   "fall": 23,
-   "steady": 22,
-   "part": 0.48,
-   "spark": [
-    -3.24,
-    5.74,
-    1.31,
-    6.69,
-    4.4
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 15.45,
-   "streak_sign": 1,
-   "streak": 4,
-   "flow": 4.33,
-   "hot": false
-  },
-  {
-   "name": "컴퓨터와주변기기",
-   "no": 293,
-   "chg": 4.02,
-   "total": 21,
-   "rise": 17,
-   "fall": 1,
-   "steady": 3,
-   "part": 0.81,
-   "spark": [
-    -1.08,
-    2.96,
-    -1.44,
-    0.77,
-    4.02
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 5.22,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 5.02,
-   "hot": false
-  },
-  {
-   "name": "철강",
-   "no": 304,
-   "chg": 4.01,
-   "total": 56,
-   "rise": 44,
-   "fall": 6,
-   "steady": 6,
-   "part": 0.79,
-   "spark": [
-    -3.36,
-    4.14,
-    -1.3,
-    -0.79,
-    4.01
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 2.5,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 4.94,
-   "hot": false
-  },
-  {
-   "name": "제약",
-   "no": 261,
-   "chg": 3.88,
-   "total": 174,
-   "rise": 148,
-   "fall": 13,
-   "steady": 13,
-   "part": 0.85,
-   "spark": [
-    -4.62,
-    2.04,
-    4.7,
-    -0.26,
-    3.88
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 5.58,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 4.97,
-   "hot": true
-  },
-  {
-   "name": "건축자재",
-   "no": 289,
-   "chg": 3.54,
-   "total": 51,
-   "rise": 41,
-   "fall": 9,
-   "steady": 1,
-   "part": 0.8,
-   "spark": [
-    -2.7,
-    3.15,
-    -2.18,
-    0.24,
-    3.54
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 1.9,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 4.39,
-   "hot": false
-  },
-  {
-   "name": "전기유틸리티",
-   "no": 325,
-   "chg": 3.29,
-   "total": 5,
-   "rise": 5,
-   "fall": 0,
-   "steady": 0,
-   "part": 1,
-   "spark": [
-    -3,
-    2.63,
-    -1.08,
-    0.9,
-    3.29
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 2.63,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 4.61,
-   "hot": true
-  },
-  {
-   "name": "자동차부품",
-   "no": 270,
-   "chg": 3.19,
-   "total": 152,
-   "rise": 131,
-   "fall": 13,
-   "steady": 8,
    "part": 0.86,
    "spark": [
-    -2.89,
-    10.4,
-    -1.81,
-    -3.23,
-    3.19
+    5.24,
+    -3.9,
+    -0.47,
+    8.44,
+    4.79
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": 5.12,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 4.11,
-   "hot": true
-  },
-  {
-   "name": "무역회사와판매업체",
-   "no": 334,
-   "chg": 3.15,
-   "total": 8,
-   "rise": 7,
-   "fall": 0,
-   "steady": 1,
-   "part": 0.88,
-   "spark": [
-    -3.39,
-    3.49,
-    -1.36,
-    0.58,
-    3.15
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 2.32,
+   "chg5": 14.38,
    "streak_sign": 1,
    "streak": 2,
-   "flow": 4.11,
+   "flow": 6.17,
    "hot": true
   },
   {
-   "name": "자동차",
-   "no": 273,
-   "chg": 3.13,
-   "total": 12,
-   "rise": 11,
-   "fall": 0,
-   "steady": 1,
+   "name": "건설",
+   "no": 279,
+   "chg": 4.44,
+   "total": 76,
+   "rise": 57,
+   "fall": 12,
+   "steady": 7,
+   "part": 0.75,
+   "spark": [
+    5.27,
+    -2.16,
+    -1.47,
+    4.98,
+    4.44
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 11.27,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 5.33,
+   "hot": false
+  },
+  {
+   "name": "디스플레이장비및부품",
+   "no": 269,
+   "chg": 4.41,
+   "total": 72,
+   "rise": 57,
+   "fall": 8,
+   "steady": 7,
+   "part": 0.79,
+   "spark": [
+    3.7,
+    -2.68,
+    2.04,
+    6,
+    4.41
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 13.97,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 5.43,
+   "hot": false
+  },
+  {
+   "name": "건강관리기술",
+   "no": 288,
+   "chg": 4.35,
+   "total": 13,
+   "rise": 12,
+   "fall": 1,
+   "steady": 0,
    "part": 0.92,
    "spark": [
-    -2.68,
-    10.81,
-    -1.06,
-    -3.09,
-    3.13
+    1.39,
+    2.58,
+    1.36,
+    6.07,
+    4.35
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": 6.64,
+   "chg5": 16.68,
    "streak_sign": 1,
-   "streak": 1,
-   "flow": 4.18,
-   "hot": true
-  },
-  {
-   "name": "항공사",
-   "no": 305,
-   "chg": 3.06,
-   "total": 9,
-   "rise": 6,
-   "fall": 3,
-   "steady": 0,
-   "part": 0.67,
-   "spark": [
-    -5.54,
-    2.96,
-    5.31,
-    -3.51,
-    3.06
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 1.85,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 3.48,
-   "hot": false
-  },
-  {
-   "name": "기타",
-   "no": 25,
-   "chg": 2.83,
-   "total": 1553,
-   "rise": 1163,
-   "fall": 347,
-   "steady": 43,
-   "part": 0.75,
-   "spark": [
-    -1.26,
-    3.58,
-    -3.25,
-    0.62,
-    2.83
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 2.38,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 3.4,
-   "hot": false
-  },
-  {
-   "name": "양방향미디어와서비스",
-   "no": 300,
-   "chg": 2.83,
-   "total": 16,
-   "rise": 13,
-   "fall": 3,
-   "steady": 0,
-   "part": 0.81,
-   "spark": [
-    -6.84,
-    4.3,
-    1.98,
-    -0.47,
-    2.83
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 1.42,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 3.53,
-   "hot": false
-  },
-  {
-   "name": "가정용품",
-   "no": 297,
-   "chg": 2.83,
-   "total": 12,
-   "rise": 9,
-   "fall": 1,
-   "steady": 2,
-   "part": 0.75,
-   "spark": [
-    -1.78,
-    1.04,
-    -2.07,
-    -0.11,
-    2.83
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": -0.17,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 3.4,
-   "hot": false
-  },
-  {
-   "name": "출판",
-   "no": 314,
-   "chg": 2.82,
-   "total": 7,
-   "rise": 7,
-   "fall": 0,
-   "steady": 0,
-   "part": 1,
-   "spark": [
-    -3.28,
-    2.63,
-    -0.45,
-    0.34,
-    2.82
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 1.95,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 3.95,
+   "streak": 5,
+   "flow": 5.81,
    "hot": true
   },
   {
    "name": "인터넷과카탈로그소매",
    "no": 308,
-   "chg": 2.64,
+   "chg": 4.18,
    "total": 6,
-   "rise": 5,
-   "fall": 1,
+   "rise": 6,
+   "fall": 0,
    "steady": 0,
-   "part": 0.83,
+   "part": 1,
    "spark": [
-    1.16,
     6.95,
     9.12,
     1.49,
-    2.64
+    2.17,
+    4.18
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": 22.98,
+   "chg5": 26.07,
    "streak_sign": 1,
    "streak": 5,
-   "flow": 3.34,
-   "hot": false
-  },
-  {
-   "name": "호텔,레스토랑,레저",
-   "no": 317,
-   "chg": 2.47,
-   "total": 20,
-   "rise": 17,
-   "fall": 2,
-   "steady": 1,
-   "part": 0.85,
-   "spark": [
-    -3.95,
-    1.67,
-    1.95,
-    0.41,
-    2.47
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 2.44,
-   "streak_sign": 1,
-   "streak": 4,
-   "flow": 3.16,
+   "flow": 5.85,
    "hot": true
   },
   {
-   "name": "종이와목재",
-   "no": 318,
-   "chg": 2.25,
-   "total": 14,
-   "rise": 12,
-   "fall": 2,
-   "steady": 0,
-   "part": 0.86,
+   "name": "자동차부품",
+   "no": 270,
+   "chg": 3.98,
+   "total": 152,
+   "rise": 123,
+   "fall": 19,
+   "steady": 10,
+   "part": 0.81,
    "spark": [
-    -2.64,
-    2.01,
-    -0.03,
-    -0.28,
-    2.25
+    10.4,
+    -1.81,
+    -3.23,
+    2.91,
+    3.98
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": 1.24,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 2.9,
-   "hot": true
-  },
-  {
-   "name": "교육서비스",
-   "no": 290,
-   "chg": 2.14,
-   "total": 24,
-   "rise": 16,
-   "fall": 3,
-   "steady": 5,
-   "part": 0.67,
-   "spark": [
-    -1.1,
-    2.12,
-    -0.38,
-    1.05,
-    2.14
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 3.85,
+   "chg5": 12.25,
    "streak_sign": 1,
    "streak": 2,
-   "flow": 2.43,
+   "flow": 4.97,
    "hot": false
   },
   {
-   "name": "게임엔터테인먼트",
-   "no": 263,
-   "chg": 2.08,
-   "total": 34,
-   "rise": 28,
-   "fall": 1,
-   "steady": 5,
-   "part": 0.82,
-   "spark": [
-    -5.09,
-    1.79,
-    4.97,
-    0.42,
-    2.08
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 3.95,
-   "streak_sign": 1,
-   "streak": 4,
-   "flow": 2.61,
-   "hot": false
-  },
-  {
-   "name": "건축제품",
-   "no": 320,
-   "chg": 2,
-   "total": 11,
-   "rise": 6,
-   "fall": 3,
-   "steady": 2,
-   "part": 0.55,
-   "spark": [
-    -1.44,
-    0.59,
-    -1.34,
-    0.97,
-    2
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 0.74,
-   "streak_sign": 1,
-   "streak": 2,
-   "flow": 2.08,
-   "hot": false
-  },
-  {
-   "name": "기타금융",
-   "no": 319,
-   "chg": 2,
-   "total": 6,
-   "rise": 5,
+   "name": "자동차",
+   "no": 273,
+   "chg": 3.84,
+   "total": 12,
+   "rise": 11,
    "fall": 0,
    "steady": 1,
+   "part": 0.92,
+   "spark": [
+    10.81,
+    -1.06,
+    -3.09,
+    2.67,
+    3.84
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 13.27,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 5.13,
+   "hot": true
+  },
+  {
+   "name": "생명과학도구및서비스",
+   "no": 262,
+   "chg": 3.79,
+   "total": 42,
+   "rise": 27,
+   "fall": 9,
+   "steady": 6,
+   "part": 0.64,
+   "spark": [
+    2.47,
+    -0.71,
+    5.37,
+    11.65,
+    3.79
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 24.23,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 4.21,
+   "hot": false
+  },
+  {
+   "name": "IT서비스",
+   "no": 267,
+   "chg": 3.42,
+   "total": 119,
+   "rise": 99,
+   "fall": 14,
+   "steady": 6,
    "part": 0.83,
    "spark": [
-    -4.39,
-    1.39,
-    0.66,
-    3.93,
-    2
+    9.64,
+    1.59,
+    -1.95,
+    6.4,
+    3.42
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": 3.44,
+   "chg5": 20.17,
    "streak_sign": 1,
-   "streak": 4,
-   "flow": 2.53,
+   "streak": 2,
+   "flow": 4.32,
    "hot": false
   },
   {
-   "name": "포장재",
-   "no": 311,
-   "chg": 1.95,
-   "total": 27,
-   "rise": 19,
-   "fall": 8,
+   "name": "출판",
+   "no": 314,
+   "chg": 3.42,
+   "total": 7,
+   "rise": 7,
+   "fall": 0,
    "steady": 0,
-   "part": 0.7,
+   "part": 1,
    "spark": [
-    -3.03,
-    1.92,
-    0.37,
-    -0.37,
-    1.95
+    2.63,
+    -0.45,
+    0.34,
+    2.52,
+    3.42
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": 0.76,
+   "chg5": 8.69,
    "streak_sign": 1,
-   "streak": 1,
-   "flow": 2.26,
-   "hot": false
-  },
-  {
-   "name": "방송과엔터테인먼트",
-   "no": 285,
-   "chg": 1.81,
-   "total": 58,
-   "rise": 44,
-   "fall": 4,
-   "steady": 10,
-   "part": 0.76,
-   "spark": [
-    -3.73,
-    0.9,
-    1.75,
-    3.41,
-    1.81
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 4.06,
-   "streak_sign": 1,
-   "streak": 4,
-   "flow": 2.19,
-   "hot": false
+   "streak": 3,
+   "flow": 4.79,
+   "hot": true
   },
   {
    "name": "항공화물운송과물류",
    "no": 326,
-   "chg": 1.71,
+   "chg": 3.39,
    "total": 13,
    "rise": 11,
-   "fall": 1,
-   "steady": 1,
+   "fall": 2,
+   "steady": 0,
    "part": 0.85,
    "spark": [
-    -6.29,
     7.72,
     -0.41,
     -2.97,
-    1.71
+    2.16,
+    3.39
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": -0.79,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 2.19,
-   "hot": true
-  },
-  {
-   "name": "광고",
-   "no": 310,
-   "chg": 1.56,
-   "total": 19,
-   "rise": 17,
-   "fall": 2,
-   "steady": 0,
-   "part": 0.89,
-   "spark": [
-    -2.68,
-    2.71,
-    1.52,
-    1,
-    1.56
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 4.09,
-   "streak_sign": 1,
-   "streak": 4,
-   "flow": 2.05,
-   "hot": true
-  },
-  {
-   "name": "식품과기본식료품소매",
-   "no": 302,
-   "chg": 1.4,
-   "total": 7,
-   "rise": 6,
-   "fall": 1,
-   "steady": 0,
-   "part": 0.86,
-   "spark": [
-    -1.7,
-    0.91,
-    0.04,
-    0.66,
-    1.4
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 1.29,
-   "streak_sign": 1,
-   "streak": 4,
-   "flow": 1.8,
-   "hot": true
-  },
-  {
-   "name": "해운사",
-   "no": 323,
-   "chg": 1.27,
-   "total": 11,
-   "rise": 11,
-   "fall": 0,
-   "steady": 0,
-   "part": 1,
-   "spark": [
-    -4.01,
-    4.62,
-    -0.79,
-    -0.1,
-    1.27
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 0.8,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 1.78,
-   "hot": true
-  },
-  {
-   "name": "부동산",
-   "no": 280,
-   "chg": 1.26,
-   "total": 29,
-   "rise": 21,
-   "fall": 5,
-   "steady": 3,
-   "part": 0.72,
-   "spark": [
-    -2.72,
-    1.71,
-    -1.6,
-    -0.41,
-    1.26
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": -1.82,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 1.48,
-   "hot": false
-  },
-  {
-   "name": "도로와철도운송",
-   "no": 329,
-   "chg": 1.22,
-   "total": 8,
-   "rise": 8,
-   "fall": 0,
-   "steady": 0,
-   "part": 1,
-   "spark": [
-    -0.75,
-    0.84,
-    -0.72,
-    3.24,
-    1.22
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 3.83,
+   "chg5": 9.95,
    "streak_sign": 1,
    "streak": 2,
-   "flow": 1.71,
+   "flow": 4.34,
+   "hot": true
+  },
+  {
+   "name": "조선",
+   "no": 291,
+   "chg": 3.31,
+   "total": 31,
+   "rise": 29,
+   "fall": 0,
+   "steady": 2,
+   "part": 0.94,
+   "spark": [
+    5.85,
+    -2.09,
+    -1.16,
+    5.13,
+    3.31
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 11.26,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 4.48,
    "hot": true
   },
   {
    "name": "손해보험",
    "no": 315,
-   "chg": 1.16,
+   "chg": 3.17,
    "total": 12,
    "rise": 11,
-   "fall": 1,
-   "steady": 0,
+   "fall": 0,
+   "steady": 1,
    "part": 0.92,
    "spark": [
-    -4.41,
     4.24,
     0.57,
     -0.41,
-    1.16
+    1.12,
+    3.17
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": 0.96,
+   "chg5": 8.92,
    "streak_sign": 1,
-   "streak": 1,
-   "flow": 1.55,
+   "streak": 2,
+   "flow": 4.24,
    "hot": true
   },
   {
-   "name": "가스유틸리티",
-   "no": 312,
-   "chg": 1.12,
-   "total": 12,
-   "rise": 11,
-   "fall": 1,
-   "steady": 0,
-   "part": 0.92,
-   "spark": [
-    -3.8,
-    2.02,
-    0.27,
-    -0.3,
-    1.12
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": -0.79,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 1.5,
-   "hot": true
-  },
-  {
-   "name": "상업서비스와공급품",
-   "no": 324,
-   "chg": 1.06,
-   "total": 31,
-   "rise": 21,
-   "fall": 6,
-   "steady": 4,
-   "part": 0.68,
-   "spark": [
-    -2.07,
-    0.83,
-    1.32,
-    -0.72,
-    1.06
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 0.38,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 1.21,
-   "hot": false
-  },
-  {
-   "name": "전문소매",
-   "no": 328,
-   "chg": 1.03,
-   "total": 5,
-   "rise": 4,
-   "fall": 0,
-   "steady": 1,
-   "part": 0.8,
-   "spark": [
-    -2.15,
-    1,
-    -2.16,
-    -0.19,
-    1.03
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": -2.5,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 1.28,
-   "hot": false
-  },
-  {
-   "name": "가구",
-   "no": 303,
-   "chg": 0.97,
-   "total": 11,
-   "rise": 6,
+   "name": "우주항공과국방",
+   "no": 284,
+   "chg": 3.03,
+   "total": 37,
+   "rise": 32,
    "fall": 4,
    "steady": 1,
-   "part": 0.55,
+   "part": 0.86,
    "spark": [
-    -2.36,
-    0.19,
-    0.64,
-    0.06,
-    0.97
+    8.03,
+    0.14,
+    0.66,
+    7.41,
+    3.03
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": -0.53,
+   "chg5": 20.51,
+   "streak_sign": 1,
+   "streak": 5,
+   "flow": 3.9,
+   "hot": true
+  },
+  {
+   "name": "생물공학",
+   "no": 286,
+   "chg": 2.92,
+   "total": 60,
+   "rise": 39,
+   "fall": 16,
+   "steady": 5,
+   "part": 0.65,
+   "spark": [
+    -0.33,
+    3.45,
+    1.56,
+    10.99,
+    2.92
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 19.62,
    "streak_sign": 1,
    "streak": 4,
-   "flow": 1.01,
+   "flow": 3.27,
    "hot": false
+  },
+  {
+   "name": "화학",
+   "no": 272,
+   "chg": 2.91,
+   "total": 122,
+   "rise": 96,
+   "fall": 21,
+   "steady": 5,
+   "part": 0.79,
+   "spark": [
+    9.16,
+    -2.96,
+    0.07,
+    7.05,
+    2.91
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 16.78,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 3.59,
+   "hot": false
+  },
+  {
+   "name": "전기제품",
+   "no": 283,
+   "chg": 2.9,
+   "total": 68,
+   "rise": 55,
+   "fall": 7,
+   "steady": 6,
+   "part": 0.81,
+   "spark": [
+    9.92,
+    -3.88,
+    -1.48,
+    6.99,
+    2.9
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 14.6,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 3.62,
+   "hot": false
+  },
+  {
+   "name": "건축자재",
+   "no": 289,
+   "chg": 2.71,
+   "total": 51,
+   "rise": 42,
+   "fall": 8,
+   "steady": 1,
+   "part": 0.82,
+   "spark": [
+    3.15,
+    -2.18,
+    0.24,
+    3.71,
+    2.71
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 7.74,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 3.4,
+   "hot": false
+  },
+  {
+   "name": "건강관리업체및서비스",
+   "no": 316,
+   "chg": 2.69,
+   "total": 31,
+   "rise": 22,
+   "fall": 7,
+   "steady": 2,
+   "part": 0.71,
+   "spark": [
+    2.17,
+    2.94,
+    0.86,
+    7.02,
+    2.69
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 16.58,
+   "streak_sign": 1,
+   "streak": 5,
+   "flow": 3.14,
+   "hot": false
+  },
+  {
+   "name": "기타",
+   "no": 25,
+   "chg": 2.53,
+   "total": 1553,
+   "rise": 1043,
+   "fall": 476,
+   "steady": 34,
+   "part": 0.67,
+   "spark": [
+    3.58,
+    -3.25,
+    0.62,
+    2.82,
+    2.53
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 6.3,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 2.87,
+   "hot": false
+  },
+  {
+   "name": "전기유틸리티",
+   "no": 325,
+   "chg": 2.35,
+   "total": 5,
+   "rise": 5,
+   "fall": 0,
+   "steady": 0,
+   "part": 1,
+   "spark": [
+    2.63,
+    -1.08,
+    0.9,
+    3.29,
+    2.35
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 8.29,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 3.29,
+   "hot": true
   },
   {
    "name": "무선통신서비스",
    "no": 333,
-   "chg": 0.87,
+   "chg": 2.26,
    "total": 4,
    "rise": 2,
    "fall": 1,
    "steady": 1,
    "part": 0.5,
    "spark": [
-    -5.55,
     3.29,
     -0.03,
     -2.89,
-    0.87
+    0.28,
+    2.26
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": -4.47,
+   "chg5": 2.83,
    "streak_sign": 1,
-   "streak": 1,
-   "flow": 0.87,
+   "streak": 2,
+   "flow": 2.26,
    "hot": false
   },
   {
-   "name": "섬유,의류,신발,호화품",
-   "no": 274,
-   "chg": 0.8,
-   "total": 82,
-   "rise": 66,
-   "fall": 8,
-   "steady": 8,
-   "part": 0.8,
+   "name": "비철금속",
+   "no": 322,
+   "chg": 2.23,
+   "total": 40,
+   "rise": 33,
+   "fall": 5,
+   "steady": 2,
+   "part": 0.83,
    "spark": [
-    -3.39,
-    1.54,
-    1.77,
-    1.14,
-    0.8
+    3.82,
+    0.7,
+    0.68,
+    5.96,
+    2.23
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": 1.78,
+   "chg5": 14.02,
    "streak_sign": 1,
-   "streak": 4,
-   "flow": 0.99,
+   "streak": 5,
+   "flow": 2.82,
+   "hot": false
+  },
+  {
+   "name": "종이와목재",
+   "no": 318,
+   "chg": 2.01,
+   "total": 14,
+   "rise": 11,
+   "fall": 3,
+   "steady": 0,
+   "part": 0.79,
+   "spark": [
+    2.01,
+    -0.03,
+    -0.28,
+    2.01,
+    2.01
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 5.82,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 2.48,
+   "hot": false
+  },
+  {
+   "name": "디스플레이패널",
+   "no": 327,
+   "chg": 2.01,
+   "total": 6,
+   "rise": 2,
+   "fall": 2,
+   "steady": 2,
+   "part": 0.33,
+   "spark": [
+    5.56,
+    -3.67,
+    -1.17,
+    4.22,
+    2.01
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 6.84,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 1.74,
+   "hot": false
+  },
+  {
+   "name": "해운사",
+   "no": 323,
+   "chg": 1.76,
+   "total": 11,
+   "rise": 11,
+   "fall": 0,
+   "steady": 0,
+   "part": 1,
+   "spark": [
+    4.62,
+    -0.79,
+    -0.1,
+    1.44,
+    1.76
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 7.03,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 2.46,
+   "hot": true
+  },
+  {
+   "name": "창업투자",
+   "no": 277,
+   "chg": 1.73,
+   "total": 87,
+   "rise": 44,
+   "fall": 22,
+   "steady": 21,
+   "part": 0.51,
+   "spark": [
+    5.74,
+    1.31,
+    6.69,
+    4.32,
+    1.73
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 21.29,
+   "streak_sign": 1,
+   "streak": 5,
+   "flow": 1.74,
+   "hot": false
+  },
+  {
+   "name": "포장재",
+   "no": 311,
+   "chg": 1.66,
+   "total": 27,
+   "rise": 20,
+   "fall": 4,
+   "steady": 3,
+   "part": 0.74,
+   "spark": [
+    1.92,
+    0.37,
+    -0.37,
+    2.17,
+    1.66
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 5.86,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 1.98,
+   "hot": false
+  },
+  {
+   "name": "식품과기본식료품소매",
+   "no": 302,
+   "chg": 1.43,
+   "total": 7,
+   "rise": 6,
+   "fall": 0,
+   "steady": 1,
+   "part": 0.86,
+   "spark": [
+    0.91,
+    0.04,
+    0.66,
+    1.38,
+    1.43
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 4.49,
+   "streak_sign": 1,
+   "streak": 5,
+   "flow": 1.84,
+   "hot": true
+  },
+  {
+   "name": "가정용품",
+   "no": 297,
+   "chg": 1.39,
+   "total": 12,
+   "rise": 6,
+   "fall": 4,
+   "steady": 2,
+   "part": 0.5,
+   "spark": [
+    1.04,
+    -2.07,
+    -0.11,
+    2.27,
+    1.39
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 2.49,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 1.39,
+   "hot": false
+  },
+  {
+   "name": "철강",
+   "no": 304,
+   "chg": 1.35,
+   "total": 56,
+   "rise": 41,
+   "fall": 8,
+   "steady": 7,
+   "part": 0.73,
+   "spark": [
+    4.14,
+    -1.3,
+    -0.79,
+    4.16,
+    1.35
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 7.65,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 1.6,
    "hot": false
   },
   {
    "name": "가정용기기와용품",
    "no": 298,
-   "chg": 0.74,
+   "chg": 1.35,
    "total": 20,
-   "rise": 18,
-   "fall": 2,
-   "steady": 0,
-   "part": 0.9,
+   "rise": 16,
+   "fall": 1,
+   "steady": 3,
+   "part": 0.8,
    "spark": [
-    -5.73,
     2.78,
     0.87,
     -1.5,
-    0.74
+    0.74,
+    1.35
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": -3.02,
+   "chg5": 4.26,
    "streak_sign": 1,
-   "streak": 1,
-   "flow": 0.98,
-   "hot": true
-  },
-  {
-   "name": "식품",
-   "no": 268,
-   "chg": 0.27,
-   "total": 90,
-   "rise": 64,
-   "fall": 19,
-   "steady": 7,
-   "part": 0.71,
-   "spark": [
-    -3.15,
-    1.92,
-    3.11,
-    -0.25,
-    0.27
-   ],
-   "spark_days": [
-    "월",
-    "화",
-    "수",
-    "목",
-    "금"
-   ],
-   "chg5": 1.8,
-   "streak_sign": 1,
-   "streak": 1,
-   "flow": 0.32,
+   "streak": 2,
+   "flow": 1.67,
    "hot": false
   },
   {
-   "name": "운송인프라",
-   "no": 296,
-   "chg": 0.14,
-   "total": 8,
-   "rise": 6,
-   "fall": 2,
-   "steady": 0,
-   "part": 0.75,
+   "name": "건축제품",
+   "no": 320,
+   "chg": 1.33,
+   "total": 11,
+   "rise": 7,
+   "fall": 3,
+   "steady": 1,
+   "part": 0.64,
    "spark": [
-    -1.04,
-    0.52,
-    -0.15,
-    0.39,
-    0.14
+    0.59,
+    -1.34,
+    0.97,
+    1.98,
+    1.33
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": -0.15,
+   "chg5": 3.55,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 1.48,
+   "hot": false
+  },
+  {
+   "name": "상업서비스와공급품",
+   "no": 324,
+   "chg": 1.27,
+   "total": 31,
+   "rise": 20,
+   "fall": 6,
+   "steady": 5,
+   "part": 0.65,
+   "spark": [
+    0.83,
+    1.32,
+    -0.72,
+    1.12,
+    1.27
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 3.86,
    "streak_sign": 1,
    "streak": 2,
-   "flow": 0.17,
+   "flow": 1.42,
+   "hot": false
+  },
+  {
+   "name": "무역회사와판매업체",
+   "no": 334,
+   "chg": 1.14,
+   "total": 8,
+   "rise": 6,
+   "fall": 0,
+   "steady": 2,
+   "part": 0.75,
+   "spark": [
+    3.49,
+    -1.36,
+    0.58,
+    2.92,
+    1.14
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 6.88,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 1.37,
+   "hot": false
+  },
+  {
+   "name": "도로와철도운송",
+   "no": 329,
+   "chg": 1.03,
+   "total": 8,
+   "rise": 5,
+   "fall": 3,
+   "steady": 0,
+   "part": 0.63,
+   "spark": [
+    0.84,
+    -0.72,
+    3.24,
+    1.38,
+    1.03
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 5.86,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 1.14,
+   "hot": false
+  },
+  {
+   "name": "방송과엔터테인먼트",
+   "no": 285,
+   "chg": 1.02,
+   "total": 58,
+   "rise": 36,
+   "fall": 12,
+   "steady": 10,
+   "part": 0.62,
+   "spark": [
+    0.9,
+    1.75,
+    3.41,
+    1.78,
+    1.02
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 9.16,
+   "streak_sign": 1,
+   "streak": 5,
+   "flow": 1.12,
+   "hot": false
+  },
+  {
+   "name": "전문소매",
+   "no": 328,
+   "chg": 1.02,
+   "total": 5,
+   "rise": 3,
+   "fall": 1,
+   "steady": 1,
+   "part": 0.6,
+   "spark": [
+    1,
+    -2.16,
+    -0.19,
+    1.08,
+    1.02
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 0.71,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 1.1,
    "hot": false
   },
   {
    "name": "은행",
    "no": 301,
-   "chg": -0.16,
+   "chg": 1.01,
    "total": 11,
-   "rise": 7,
-   "fall": 4,
+   "rise": 11,
+   "fall": 0,
    "steady": 0,
-   "part": 0.36,
+   "part": 1,
    "spark": [
-    -4.79,
     4.53,
     -1.29,
     -1.09,
-    -0.16
+    -0.3,
+    1.01
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": -2.99,
-   "streak_sign": -1,
-   "streak": 3,
-   "flow": -0.14,
+   "chg5": 2.78,
+   "streak_sign": 1,
+   "streak": 1,
+   "flow": 1.41,
+   "hot": true
+  },
+  {
+   "name": "섬유,의류,신발,호화품",
+   "no": 274,
+   "chg": 0.97,
+   "total": 82,
+   "rise": 57,
+   "fall": 17,
+   "steady": 8,
+   "part": 0.7,
+   "spark": [
+    1.54,
+    1.77,
+    1.14,
+    0.77,
+    0.97
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 6.34,
+   "streak_sign": 1,
+   "streak": 5,
+   "flow": 1.13,
    "hot": false
   },
   {
-   "name": "음료",
-   "no": 309,
-   "chg": -0.19,
+   "name": "건강관리장비와용품",
+   "no": 281,
+   "chg": 0.93,
+   "total": 105,
+   "rise": 68,
+   "fall": 20,
+   "steady": 17,
+   "part": 0.65,
+   "spark": [
+    2.87,
+    1.86,
+    0.47,
+    6.14,
+    0.93
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 12.78,
+   "streak_sign": 1,
+   "streak": 5,
+   "flow": 1.04,
+   "hot": false
+  },
+  {
+   "name": "양방향미디어와서비스",
+   "no": 300,
+   "chg": 0.86,
    "total": 16,
-   "rise": 12,
+   "rise": 13,
+   "fall": 3,
+   "steady": 0,
+   "part": 0.81,
+   "spark": [
+    4.3,
+    1.98,
+    -0.47,
+    2.32,
+    0.86
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 9.25,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 1.07,
+   "hot": false
+  },
+  {
+   "name": "가스유틸리티",
+   "no": 312,
+   "chg": 0.84,
+   "total": 12,
+   "rise": 10,
+   "fall": 1,
+   "steady": 1,
+   "part": 0.83,
+   "spark": [
+    2.02,
+    0.27,
+    -0.3,
+    1.34,
+    0.84
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 4.22,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 1.06,
+   "hot": false
+  },
+  {
+   "name": "교육서비스",
+   "no": 290,
+   "chg": 0.72,
+   "total": 24,
+   "rise": 15,
+   "fall": 5,
+   "steady": 4,
+   "part": 0.63,
+   "spark": [
+    2.12,
+    -0.38,
+    1.05,
+    2.18,
+    0.72
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 5.8,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 0.79,
+   "hot": false
+  },
+  {
+   "name": "제약",
+   "no": 261,
+   "chg": 0.43,
+   "total": 174,
+   "rise": 129,
+   "fall": 32,
+   "steady": 13,
+   "part": 0.74,
+   "spark": [
+    2.04,
+    4.7,
+    -0.26,
+    3.81,
+    0.43
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 11.09,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 0.51,
+   "hot": false
+  },
+  {
+   "name": "레저용장비와제품",
+   "no": 271,
+   "chg": 0.41,
+   "total": 13,
+   "rise": 9,
+   "fall": 4,
+   "steady": 0,
+   "part": 0.69,
+   "spark": [
+    -0.2,
+    -1.96,
+    1.67,
+    6.32,
+    0.41
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 6.2,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 0.47,
+   "hot": false
+  },
+  {
+   "name": "가구",
+   "no": 303,
+   "chg": 0.4,
+   "total": 11,
+   "rise": 7,
    "fall": 3,
    "steady": 1,
-   "part": 0.19,
+   "part": 0.64,
    "spark": [
-    -2.95,
-    1.92,
-    0.79,
-    -0.43,
-    -0.19
+    0.19,
+    0.64,
+    0.06,
+    0.84,
+    0.4
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": -0.92,
-   "streak_sign": -1,
-   "streak": 2,
-   "flow": -0.14,
+   "chg5": 2.15,
+   "streak_sign": 1,
+   "streak": 5,
+   "flow": 0.44,
    "hot": false
   },
   {
-   "name": "화장품",
-   "no": 266,
-   "chg": -0.49,
-   "total": 64,
-   "rise": 51,
-   "fall": 12,
-   "steady": 1,
-   "part": 0.19,
+   "name": "광고",
+   "no": 310,
+   "chg": 0.36,
+   "total": 19,
+   "rise": 15,
+   "fall": 4,
+   "steady": 0,
+   "part": 0.79,
    "spark": [
-    1.33,
-    2.73,
-    7.11,
-    0.4,
-    -0.49
+    2.71,
+    1.52,
+    1,
+    1.37,
+    0.36
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": 11.4,
-   "streak_sign": -1,
-   "streak": 1,
-   "flow": -0.37,
+   "chg5": 7.14,
+   "streak_sign": 1,
+   "streak": 5,
+   "flow": 0.44,
+   "hot": false
+  },
+  {
+   "name": "운송인프라",
+   "no": 296,
+   "chg": 0.34,
+   "total": 8,
+   "rise": 7,
+   "fall": 0,
+   "steady": 1,
+   "part": 0.88,
+   "spark": [
+    0.52,
+    -0.15,
+    0.39,
+    0.04,
+    0.34
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 1.14,
+   "streak_sign": 1,
+   "streak": 3,
+   "flow": 0.44,
+   "hot": true
+  },
+  {
+   "name": "식품",
+   "no": 268,
+   "chg": 0.29,
+   "total": 90,
+   "rise": 60,
+   "fall": 24,
+   "steady": 6,
+   "part": 0.67,
+   "spark": [
+    1.92,
+    3.11,
+    -0.25,
+    0.22,
+    0.29
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 5.36,
+   "streak_sign": 1,
+   "streak": 2,
+   "flow": 0.33,
    "hot": false
   },
   {
    "name": "백화점과일반상점",
    "no": 264,
-   "chg": -1.64,
+   "chg": 0.24,
    "total": 14,
-   "rise": 8,
-   "fall": 6,
+   "rise": 9,
+   "fall": 5,
    "steady": 0,
-   "part": 0.43,
+   "part": 0.64,
    "spark": [
-    -5.51,
     1.34,
     3.23,
     -1.18,
-    -1.64
+    -1.66,
+    0.24
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": -3.92,
+   "chg5": 1.91,
+   "streak_sign": 1,
+   "streak": 1,
+   "flow": 0.27,
+   "hot": false
+  },
+  {
+   "name": "화장품",
+   "no": 266,
+   "chg": 0.22,
+   "total": 64,
+   "rise": 41,
+   "fall": 19,
+   "steady": 4,
+   "part": 0.64,
+   "spark": [
+    2.73,
+    7.11,
+    0.4,
+    -0.53,
+    0.22
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 10.13,
+   "streak_sign": 1,
+   "streak": 1,
+   "flow": 0.24,
+   "hot": false
+  },
+  {
+   "name": "기타금융",
+   "no": 319,
+   "chg": 0.14,
+   "total": 6,
+   "rise": 3,
+   "fall": 3,
+   "steady": 0,
+   "part": 0.5,
+   "spark": [
+    1.39,
+    0.66,
+    3.93,
+    1.7,
+    0.14
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 8.02,
+   "streak_sign": 1,
+   "streak": 5,
+   "flow": 0.14,
+   "hot": false
+  },
+  {
+   "name": "게임엔터테인먼트",
+   "no": 263,
+   "chg": -0.1,
+   "total": 34,
+   "rise": 20,
+   "fall": 10,
+   "steady": 4,
+   "part": 0.29,
+   "spark": [
+    1.79,
+    4.97,
+    0.42,
+    2.11,
+    -0.1
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 9.45,
    "streak_sign": -1,
-   "streak": 2,
-   "flow": -1.55,
+   "streak": 1,
+   "flow": -0.08,
+   "hot": false
+  },
+  {
+   "name": "호텔,레스토랑,레저",
+   "no": 317,
+   "chg": -0.2,
+   "total": 20,
+   "rise": 14,
+   "fall": 6,
+   "steady": 0,
+   "part": 0.3,
+   "spark": [
+    1.67,
+    1.95,
+    0.41,
+    2.35,
+    -0.2
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 6.31,
+   "streak_sign": -1,
+   "streak": 1,
+   "flow": -0.17,
+   "hot": false
+  },
+  {
+   "name": "음료",
+   "no": 309,
+   "chg": -0.23,
+   "total": 16,
+   "rise": 8,
+   "fall": 7,
+   "steady": 1,
+   "part": 0.44,
+   "spark": [
+    1.92,
+    0.79,
+    -0.43,
+    -0.09,
+    -0.23
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 1.96,
+   "streak_sign": -1,
+   "streak": 3,
+   "flow": -0.22,
+   "hot": false
+  },
+  {
+   "name": "판매업체",
+   "no": 265,
+   "chg": -0.8,
+   "total": 13,
+   "rise": 9,
+   "fall": 2,
+   "steady": 2,
+   "part": 0.15,
+   "spark": [
+    4.21,
+    -0.48,
+    0.13,
+    7.66,
+    -0.8
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 10.9,
+   "streak_sign": -1,
+   "streak": 1,
+   "flow": -0.58,
+   "hot": false
+  },
+  {
+   "name": "부동산",
+   "no": 280,
+   "chg": -0.86,
+   "total": 29,
+   "rise": 13,
+   "fall": 13,
+   "steady": 3,
+   "part": 0.45,
+   "spark": [
+    1.71,
+    -1.6,
+    -0.41,
+    1.54,
+    -0.86
+   ],
+   "spark_days": [
+    "화",
+    "수",
+    "목",
+    "금",
+    "월"
+   ],
+   "chg5": 0.34,
+   "streak_sign": -1,
+   "streak": 1,
+   "flow": -0.83,
    "hot": false
   },
   {
    "name": "다각화된통신서비스",
    "no": 336,
-   "chg": -2.42,
+   "chg": -0.88,
    "total": 3,
-   "rise": 0,
-   "fall": 3,
+   "rise": 1,
+   "fall": 2,
    "steady": 0,
-   "part": 1,
+   "part": 0.67,
    "spark": [
-    -3.46,
     2.52,
     2.27,
     -0.14,
-    -2.42
+    -2.72,
+    -0.88
    ],
    "spark_days": [
-    "월",
     "화",
     "수",
     "목",
-    "금"
+    "금",
+    "월"
    ],
-   "chg5": -1.37,
+   "chg5": 0.96,
    "streak_sign": -1,
-   "streak": 2,
-   "flow": -3.39,
+   "streak": 3,
+   "flow": -1,
    "hot": false
   }
  ],
@@ -2199,163 +2207,163 @@
    "kind": "kr",
    "ticker": "KOSPI",
    "unit": "",
-   "last": 4915.68,
-   "chg": 4.34,
-   "at": "2026-11-27T20:15:00+09:00"
+   "last": 5221.17,
+   "chg": 6.21,
+   "at": "2026-11-30T20:15:00+09:00"
   },
   {
    "name": "코스닥",
    "kind": "kr",
    "ticker": "KOSDAQ",
    "unit": "",
-   "last": 708.99,
-   "chg": 8.13,
-   "at": "2026-11-27T20:15:00+09:00"
+   "last": 736.55,
+   "chg": 3.89,
+   "at": "2026-11-30T20:15:00+09:00"
   },
   {
    "name": "코스피200",
    "kind": "kr",
    "ticker": "KPI200",
    "unit": "",
-   "last": 758.51,
-   "chg": 4.32,
-   "at": "2026-11-27T20:15:00+09:00"
+   "last": 810.01,
+   "chg": 6.79,
+   "at": "2026-11-30T20:15:00+09:00"
   },
   {
    "name": "다우",
    "kind": "us",
    "ticker": "^DJI",
    "unit": "",
-   "last": 50774.94,
-   "chg": 1.18
+   "last": 50823.73,
+   "chg": 0.1
   },
   {
    "name": "S&P500",
    "kind": "us",
    "ticker": "^GSPC",
    "unit": "",
-   "last": 7297.49,
-   "chg": 1.6
+   "last": 7344.73,
+   "chg": 0.65
   },
   {
    "name": "나스닥",
    "kind": "us",
    "ticker": "^IXIC",
    "unit": "",
-   "last": 24129.5,
-   "chg": 2.31
+   "last": 24479.21,
+   "chg": 1.45
   },
   {
    "name": "필라델피아 반도체",
    "kind": "us",
    "ticker": "^SOX",
    "unit": "",
-   "last": 9186.71,
-   "chg": 4.69
+   "last": 9438.71,
+   "chg": 2.74
   },
   {
    "name": "나스닥 선물",
    "kind": "fut",
    "ticker": "NQ=F",
    "unit": "",
-   "last": 26773,
-   "chg": 2.58
+   "last": 27059,
+   "chg": 1.1
   },
   {
    "name": "S&P500 선물",
    "kind": "fut",
    "ticker": "ES=F",
    "unit": "",
-   "last": 7308,
-   "chg": 1.56
+   "last": 7351,
+   "chg": 0.58
   },
   {
    "name": "닛케이",
    "kind": "asia",
    "ticker": "^N225",
    "unit": "",
-   "last": 58711.11,
-   "chg": 2.11
+   "last": 60070.75,
+   "chg": 2.32
   },
   {
    "name": "상하이종합",
    "kind": "asia",
    "ticker": "000001.SS",
    "unit": "",
-   "last": 3606.49,
-   "chg": 3.73
+   "last": 3674.49,
+   "chg": 1.89
   },
   {
    "name": "항셍",
    "kind": "asia",
    "ticker": "^HSI",
    "unit": "",
-   "last": 22694.77,
-   "chg": 2.11
+   "last": 22902.43,
+   "chg": 0.92
   },
   {
    "name": "대만 가권",
    "kind": "asia",
    "ticker": "^TWII",
    "unit": "",
-   "last": 39308.08,
-   "chg": 0.4
+   "last": 41119.55,
+   "chg": 4.61
   },
   {
    "name": "원달러",
    "kind": "fx",
    "ticker": "KRW=X",
    "unit": "원",
-   "last": 1333,
-   "chg": -0.72
+   "last": 1325,
+   "chg": -0.57
   },
   {
    "name": "달러인덱스",
    "kind": "fx",
    "ticker": "DX-Y.NYB",
    "unit": "",
-   "last": 104.02,
-   "chg": 0.34
+   "last": 104.44,
+   "chg": 0.41
   },
   {
    "name": "유가(WTI)",
    "kind": "cmd",
    "ticker": "CL=F",
    "unit": "$",
-   "last": 82.82,
-   "chg": -1.03
+   "last": 82.68,
+   "chg": -0.48
   },
   {
    "name": "금",
    "kind": "cmd",
    "ticker": "GC=F",
    "unit": "$",
-   "last": 3674,
-   "chg": 3.06
+   "last": 3653,
+   "chg": -0.41
   },
   {
    "name": "미국 10년 금리",
    "kind": "rate",
    "ticker": "^TNX",
    "unit": "%",
-   "last": 4.93,
-   "chg": 1.65
+   "last": 4.92,
+   "chg": -0.26
   },
   {
    "name": "공포지수(VIX)",
    "kind": "risk",
    "ticker": "^VIX",
    "unit": "",
-   "last": 24.45,
-   "chg": -8.75
+   "last": 21.9,
+   "chg": -8.01
   },
   {
    "name": "비트코인",
    "kind": "crypto",
    "ticker": "BTC-USD",
    "unit": "$",
-   "last": 59873,
-   "chg": -0.88
+   "last": 58619,
+   "chg": -1.36
   }
  ],
  "errors": [],
@@ -2365,60 +2373,60 @@
    "kind": "us",
    "title": "미국 11월 고용보고서",
    "note": "",
-   "dday": 6,
+   "dday": 3,
    "label": "12월 4일 (금)",
-   "dtext": "D-6"
+   "dtext": "D-3"
   },
   {
    "date": "2026-12-09",
    "kind": "fomc",
    "title": "FOMC 결정 (전망치 발표)",
    "note": "점도표 공개",
-   "dday": 11,
+   "dday": 8,
    "label": "12월 9일 (수)",
-   "dtext": "D-11"
+   "dtext": "D-8"
   },
   {
    "date": "2026-12-10",
    "kind": "expiry",
    "title": "선물·옵션 동시만기",
    "note": "네 마녀의 날 · 변동성 큼",
-   "dday": 12,
+   "dday": 9,
    "label": "12월 10일 (목)",
-   "dtext": "D-12"
+   "dtext": "D-9"
   },
   {
    "date": "2026-12-10",
    "kind": "us",
    "title": "미국 11월 CPI",
    "note": "",
-   "dday": 12,
+   "dday": 9,
    "label": "12월 10일 (목)",
-   "dtext": "D-12"
+   "dtext": "D-9"
   },
   {
    "date": "2026-12-18",
    "kind": "expiry",
    "title": "미국 옵션 만기",
    "note": "",
-   "dday": 20,
+   "dday": 17,
    "label": "12월 18일 (금)",
-   "dtext": "D-20"
+   "dtext": "D-17"
   },
   {
    "date": "2026-12-24",
    "kind": "us",
    "title": "미국 조기 폐장",
    "note": "한국시간 새벽 3시 마감",
-   "dday": 26,
+   "dday": 23,
    "label": "12월 24일 (목)",
-   "dtext": "D-26"
+   "dtext": "D-23"
   }
  ],
  "history": {
   "src": "kv",
-  "days": 45,
-  "last": "2026-11-27"
+  "days": 46,
+  "last": "2026-11-30"
  },
- "archived_at": "2026-11-28 03:11"
+ "archived_at": "2026-12-01 06:25"
 }
